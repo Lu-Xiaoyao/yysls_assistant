@@ -1,0 +1,16 @@
+.venv/
+build/
+dist/
+.idea/
+
+__pycache__/
+*.spec
+*.pyc
+*.pyo
+*.pyd
+*.pyw
+*.pyz
+*.pywz
+*.pyzw
+
+test.txt
